@@ -1,0 +1,19 @@
+body {
+    background: beige;
+    font-family: Arial, sans-serif;
+    margin: 0.2%;
+    text-align: center;
+}
+h1 {
+    margin-top: 20px;
+    color: #2e3d49;
+}
+.map {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+p {
+    font-size: 20px;
+}
